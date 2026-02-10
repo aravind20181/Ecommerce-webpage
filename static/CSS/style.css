@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', system-ui, sans-serif;
+}
+
+
+#logo img {
+    margin: 5px 10px;
+    height: 95px;
+}
+
+
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 10px 60px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    font-size: 1.2rem;
+}
+
+.navbar ul li a {
+    padding: 6px 20px;
+    color: black;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+.navbar ul li a:hover {
+    background-color: gold;
+}
+
+
+#hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+    background: url(/static/images/heroimg.png) no-repeat center/cover;
+    
+}
+
+.text {
+    max-width: 500px;
+    text-align: center;
+    color: white;
+    margin-top: 200px;
+}
+
+#hero h1 {
+    color: gold;
+}
+
+#hero button {
+    margin-top: 15px;
+    width: 140px;
+    height: 40px;
+    border-radius: 6px;
+    background-color: gold;
+    border: none;
+    cursor: pointer;
+}
+
+
+.section-title {
+    margin: 40px 0 20px 45px;
+}
+
+
+#Products {
+    display: flex;
+    gap: 20px;
+    padding: 0 70px 60px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 2%;
+}
+
+.product-card {
+    background: white;
+    width: 260px;
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+   
+}
+
+.product-card button {
+    margin-top: 12px;
+    padding: 10px 22px;
+    border-radius: 22px;
+    border: none;
+    background: #4CAF50;
+    color: white;
+    cursor: pointer;
+}
+
+
+footer {
+    background-color: black;
+    color: white;
+    padding: 60px 80px 30px;
+}
+
+/* MAIN FOOTER LAYOUT */
+.footer-container {
+    display: flex;                 /* 🔥 MISSING */
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* EACH COLUMN */
+.footer-section {
+    max-width: 250px;
+}
+
+.footer-section h3,
+.footer-section h4 {
+    margin-bottom: 15px;
+    color: gold;
+}
+
+/* LIST FIX */
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.footer-section ul li a:hover {
+    color: gold;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    border-top: 1px solid gray;
+    padding-top: 15px;
+    font-size: 0.85rem;
+    color: #aaa;
+}
+
+
+
